@@ -1,0 +1,11 @@
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.vscode/
+.DS_Store
+Thumbs.db
+anim/
+*.mp4
+*.gif
